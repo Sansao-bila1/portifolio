@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio Profissional – Sansão Júnior Bila</title>
+<meta name="description" content="Portfólio profissional de Sansão Júnior Bila. Descubra meus projetos em desenvolvimento web e software e entre em contato.">
+<style>
+::before  :after { margin:0; padding:0; box-sizing:border-box; }
+
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #1f1e2c, #3e3b5a);
+  color: #e0e0e5;
+  scroll-behavior: smooth;
+  min-height: 100vh;
+}
+
+
+a { color: #82aaff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+
+header {
+  text-align: center;
+  padding: 4rem 1rem;
+  position: relative;
+}
+header img {
+  width: 160px;
+  border-radius: 50%;
+  border: 3px solid #82aaff;
+  margin-bottom: 1rem;
+}
+header h1 {
+  font-size: 3rem;
+  color: #f0f0f5;
+  margin-bottom: 0.5rem;
+}
+header p {
+  font-size: 1.2rem;
+  color: #c8c8d0;
+  max-width: 600px;
+  margin: auto;
+}
+
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem;
+  background: rgba(30,28,45,0.85);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(5px);
+}
+nav a {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+nav a:hover {
+  background: #82aaff;
+  color: #1f1e2c;
+}
+
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem 1rem;
+}
+
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #82aaff;
+  position: relative;
+}
+h2::after {
+  content:'';
+  width: 60px;
+  height: 4px;
+  background: #82aaff;
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  border-radius: 2px;
+}
+
+
+section p {
+  font-size: 1.1rem;
+  color: #c8c8d0;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+form input, form textarea {
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+}
+form button {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #82aaff;
+  color: #1f1e2c;
+  cursor: pointer;
+  transition: 0.3s;
+}
+form button:hover { background: #6f93d6; }
+
+
+button:focus, input:focus, textarea:focus {
+  outline: 2px solid #82aaff;
+  outline-offset: 2px;
+}
+
+
+.projetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: rgba(40,37,58,0.9);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+.card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: #e0e0e5;
+}
+.card p {
+  font-size: 1rem;
+  color: #c8c8d0;
+  line-height: 1.5;
+}
+.card button {
+  margin-top: 1rem;
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #82aaff;
+  color: #1f1e2c;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card button:hover { background: #6f93d6; }
+
+
+.btn-flut {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #82aaff;
+  color: #1f1e2c;
+  border: none;
+  padding: 16px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-flut:hover { background: #6f93d6; }
+
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: rgba(30,28,45,0.85);
+  color: #c8c8d0;
+  margin-top: 2rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="https://img.icons8.com/ios-filled/200/82aaff/programming.png" alt="Ícone de programador – Sansão Júnior Bila">
+  <h1>Sansão Júnior Bila</h1>
+  <p>Transformo ideias em soluções digitais impactantes. Código é minha arte, tecnologia é minha expressão.</p>
+</header>
+
+<nav aria-label="Navegação principal">
+  <a href="#sobre">Sobre</a>
+  <a href="#projetos">Projetos</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<div class="container">
+
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Sou Sansão Júnior Bila, estudante de informática e entusiasta de desenvolvimento web e software. Minha paixão é criar soluções digitais que unem funcionalidade e estética. Busco sempre inovar e aprender, entregando projetos com qualidade profissional.</p>
+  </section>
+
+  <section id="projetos">
+    <h2>Meus Projetos</h2>
+    <div class="projetos">
+
+      <div class="card">
+        <img src="https://via.placeholder.com/400x200" alt="Miniatura do projeto A – aplicação web moderna">
+        <h3>Projeto A</h3>
+        <p>Aplicação web que combina design moderno e funcionalidades intuitivas, oferecendo experiência única ao usuário.</p>
+        <a href="https://github.com/seu-usuario/projetoA" target="_blank">
+          <button>Ver Projeto</button>
+        </a>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/400x200" alt="Miniatura do projeto B – automação de processos">
+        <h3>Projeto B</h3>
+        <p>Projeto de automação que otimiza processos, unindo eficiência e interface agradável.</p>
+        <a href="https://github.com/seu-usuario/projetoB" target="_blank">
+          <button>Ver Projeto</button>
+        </a>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/400x200" alt="Miniatura do projeto C – solução digital real">
+        <h3>Projeto C</h3>
+        <p>Solução digital que transforma ideias em aplicações reais, com foco em performance e usabilidade.</p>
+        <a href="https://github.com/seu-usuario/projetoC" target="_blank">
+          <button>Ver Projeto</button>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+
+    <form action="https://formspree.io/f/yourformid" method="POST">
+      <input type="text" name="name" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu e-mail" required>
+      <textarea name="message" placeholder="Sua mensagem" rows="5" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+
+    <p>📧 Email: <a href="mailto:desconhecidoanonimous752@gmail.com">desconhecidoanonimous752@gmail.com</a></p>
+    <p>📱 WhatsApp: <a href="https://wa.me/258876663001" target="_blank">+258 876 663 001</a></p>
+  </section>
+
+</div>
+
+<button class="btn-flut" onclick="window.scrollTo({top:0,behavior:'smooth'})">⬆</button>
+
+<footer>
+  © 2025 – Sansão Júnior Bila. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
